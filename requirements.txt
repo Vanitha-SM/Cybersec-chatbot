@@ -1,0 +1,12 @@
+faiss-cpu==1.12.0
+fastapi==0.115.5
+uvicorn[standard]==0.34.0
+pydantic==2.9.2
+python-dotenv==1.0.1
+pandas==2.3.2
+numpy==2.3.3
+sentence-transformers==3.2.1
+openai==1.51.2
+scikit-learn==1.5.2
+rank-bm25==0.2.2
+orjson==3.10.7

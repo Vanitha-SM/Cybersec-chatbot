@@ -1,3 +1,5 @@
+*.jsonl filter=lfs diff=lfs merge=lfs -text
+*.index filter=lfs diff=lfs merge=lfs -text
 data/cves.jsonl filter=lfs diff=lfs merge=lfs -text
 data/cves_enriched.jsonl filter=lfs diff=lfs merge=lfs -text
 data/cves_faiss.index filter=lfs diff=lfs merge=lfs -text
